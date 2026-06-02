@@ -1,8 +1,4 @@
-
-from ctypes import cast
-from operator import truediv
 import random
-
 
 numero_secreto = random.randint(1,101)
 cant_intentos = 0
